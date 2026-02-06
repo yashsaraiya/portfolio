@@ -1,0 +1,101 @@
+     body{
+        margin: 0;
+        font-family : arial ;
+        background: #756363;
+        color: rgb(255, 255, 255);
+        font-family: "Sekuya", system-ui;
+        font-weight: 40;
+        font-style: normal;
+    }
+    nav{
+         position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(116, 33, 33, 0); /* transparent black */
+  padding: 10px 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+    }
+    nav ul{
+    list-style: none;
+    display: flex;
+    padding: 0%;
+    margin: 0%;
+    }
+    nav a{
+        color: rgb(255, 255, 255);
+        margin: 10px;
+        text-decoration: none;
+    }
+    .Hero{
+        height: 180vh;
+        background: url("Photos/IMG_20260113_084346.jpg") ;
+        background-size: cover;
+        text-align: center;
+        padding-top: 150px;
+    }
+    .Gallary{
+    display: flex;
+    gap:10px
+    }
+    button {
+  padding: 12px 30px;
+  font-size: 16px;
+  font-family: inherit;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: white;
+  color: black;
+}
+.Gallary{
+  display : flex;
+  gap:10px;
+}
+.Gallary img{
+  width: 400px;
+  height: 400px;
+  border-radius: 10px;
+
+}
+@keyframes fadeup {
+  from{
+    opticity : 0;
+    transform: translateY(40px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.Hero h1,
+.Hero p,
+.Hero button {
+  animation: fadeUp 1s ease forwards;
+}
+.btn{
+   padding: 14px 36px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+.btn:hover {
+  background: white;
+  color: black;
+  transform: scale(1.05);
+}
